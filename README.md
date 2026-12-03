@@ -37,7 +37,7 @@ The five parts sit along the bottom of the screen.
   <tr>
     <td align="center" valign="top"><img src="assets/guide/play.png" alt="Play" width="200"><br><b>Play</b><br>Your record, a calendar of your matches, and the journal. Tap <b>+</b> to start a match.</td>
     <td align="center" valign="top"><img src="assets/guide/browse.png" alt="Browse" width="200"><br><b>Browse</b><br>Every card, the rules, your bookmarks and notes (Marginalia) and Community Rulings. Search it all from the bar at the bottom.</td>
-    <td></td>
+    <td align="center" valign="top"><img src="assets/guide/life-counter.png" alt="The life counter in a match" width="200"><br><b>Life counter</b><br>Life, mana and thresholds for both players on one phone, facing each other, or a match across two phones.</td>
   </tr>
 </table>
 
