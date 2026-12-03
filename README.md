@@ -15,16 +15,33 @@ Compendium is one app with five parts.
 | | |
 |---|---|
 | **Home** | Your decks, your figures, and a quick way back to the last thing you opened. |
-| **Codex** | Every card, the rules and the official FAQs, searchable offline. Community Rulings let you read and ask questions about how cards work. Add your own notes and bookmarks. |
 | **Collection** | Track what you own by printing and finish, keep wanted lists, and add cards by pointing the camera at them with The Seer. |
 | **Decks** | Build and manage decks, see their stats, compare them with your collection, and share them by link or QR code. Explore shows decks other players have shared. |
 | **Play** | A life counter for your matches, with a journal of every game, your rivals and your record. |
+| **Browse** | Every card, the rules and the official FAQs, searchable offline. Community Rulings let you read and ask questions about how cards work. Add your own notes and bookmarks. |
 
 It works offline. You sign in once (Google, Discord or email), and after that the app keeps working with no connection. When you are back online, your collection, decks and matches sync to your account, and the same account opens on the website at [compendium.sadkinglabs.com](https://compendium.sadkinglabs.com).
 
 Card art is the one thing that needs a connection the first time you see a card. After that it is kept on your phone.
 
-## What you need
+## A quick tour
+
+The five parts sit along the bottom of the screen.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/guide/home.png" alt="Home" width="200"><br><b>Home</b><br>Your page, your decks, and quick ways to start: create a deck, add cards, start a match, or open The Seer.</td>
+    <td align="center" valign="top" width="33%"><img src="assets/guide/collection.png" alt="Collection" width="200"><br><b>Collection</b><br>How much of the game you own, where your cards are kept, and your wanted lists.</td>
+    <td align="center" valign="top" width="33%"><img src="assets/guide/decks.png" alt="Decks" width="200"><br><b>Decks</b><br>Your library of decks. Explore shows the decks other players have made public.</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/guide/play.png" alt="Play" width="200"><br><b>Play</b><br>Your record, a calendar of your matches, and the journal. Tap <b>+</b> to start a match.</td>
+    <td align="center" valign="top"><img src="assets/guide/browse.png" alt="Browse" width="200"><br><b>Browse</b><br>Every card, the rules, your bookmarks and notes (Marginalia) and Community Rulings. Search it all from the bar at the bottom.</td>
+    <td></td>
+  </tr>
+</table>
+
+## Requirements
 
 - An Android phone running **Android 10 or later**, with a 64-bit ARM processor. That covers almost every phone sold since 2019.
 - An up-to-date **Android System WebView** (it updates through the Play Store).
@@ -51,30 +68,13 @@ Card art is the one thing that needs a connection the first time you see a card.
 
    <img src="assets/guide/sign-in.png" alt="Compendium's sign-in screen" width="240">
 
-## Install by hand
+## Manual install
 
 1. Open the [latest release](https://github.com/sadkinglabs/compendium-release/releases/latest) on your phone.
 2. Download the `.apk` file and open it.
 3. Allow your browser to install apps when Android asks.
 
 You will need to come back here for each update.
-
-## A quick tour
-
-The five parts sit along the bottom of the screen.
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="assets/guide/home.png" alt="Home" width="200"><br><b>Home</b><br>Your page, your decks, and quick ways to start: create a deck, add cards, start a match, or open The Seer.</td>
-    <td align="center" valign="top" width="33%"><img src="assets/guide/codex.png" alt="Codex" width="200"><br><b>Codex</b><br>Every card, the rules, your bookmarks and notes (Marginalia) and Community Rulings. Search it all from the bar at the bottom.</td>
-    <td align="center" valign="top" width="33%"><img src="assets/guide/collection.png" alt="Collection" width="200"><br><b>Collection</b><br>How much of the game you own, where your cards are kept, and your wanted lists.</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="assets/guide/decks.png" alt="Decks" width="200"><br><b>Decks</b><br>Your library of decks. Explore shows the decks other players have made public.</td>
-    <td align="center" valign="top"><img src="assets/guide/play.png" alt="Play" width="200"><br><b>Play</b><br>Your record, a calendar of your matches, and the journal. Tap <b>+</b> to start a match.</td>
-    <td></td>
-  </tr>
-</table>
 
 ## Updates, and where you hear about them
 
